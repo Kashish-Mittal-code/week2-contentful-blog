@@ -1,16 +1,61 @@
-# React + Vite
+# Week 2 - Contentful Blog
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern blog application built with React, Vite, and Contentful CMS as part of the Week 2 onboarding assignment.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React + Vite
+- Contentful CMS Integration
+- Dynamic Blog Listing
+- Blog Details Page
+- Search Blogs by Title
+- Loading State
+- Empty State
+- Responsive Design
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- Contentful CMS
+- React Router DOM
+- CSS
 
-## Expanding the Oxlint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Clone the repository:
+
+```bash
+git clone https://github.com/Kashish-Mittal-code/week2-contentful-blog.git
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+## Content Model
+
+The project uses a **Blog Post** content model in Contentful with the following fields:
+
+- Title
+- Image
+- Body
+- Date
+
+## Author
+
+Kashish Mittal
